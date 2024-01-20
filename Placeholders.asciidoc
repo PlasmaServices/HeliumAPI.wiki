@@ -1,11 +1,11 @@
 **Placeholders-**
 
 * `%helium_player_chat_color%` - returns player's selected chat color
-* `%helium_rank_name%` - returns player's rank (unformatted)
-* `%helium_rank_display_name%` - returns player's rank display name
-* `%helium_rank_color%` - returns the color of player's rank
-* `%helium_rank_prefix%` - returns the player's rank prefix
-* `%helium_rank_suffix%` - returns the player's rank suffix
+* `%helium_player_rank_name%` - returns player's rank (unformatted)
+* `%helium_player_rank_display_name%` - returns player's rank display name
+* `%helium_player_rank_color%` - returns the color of player's rank
+* `%helium_player_rank_prefix%` - returns the player's rank prefix
+* `%helium_player_rank_suffix%` - returns the player's rank suffix
 * `%helium_player_coins_formatted%` - returns the amount of coins the player has (formatted with commas)
 * `%helium_player_coins%` - returns the amount of coins the player has (unformatted)
 * `%helium_player_namemc_vote%` - returns ✔️ if the player has liked the server on NameMC and ✖️ if the player has not
