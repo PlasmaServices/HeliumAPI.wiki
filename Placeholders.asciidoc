@@ -2,6 +2,7 @@
 
 * `%helium_player_chat_color%` - returns player's selected chat color
 * `%helium_player_rank_name%` - returns player's rank (unformatted)
+* `%helium_player_display_name%`- returns the player's colored display name
 * `%helium_player_rank_display_name%` - returns player's rank display name
 * `%helium_player_rank_color%` - returns the color of player's rank
 * `%helium_player_rank_prefix%` - returns the player's rank prefix
