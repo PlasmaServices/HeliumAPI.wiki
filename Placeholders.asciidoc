@@ -6,7 +6,7 @@
 * `%helium_player_rank_color%` - returns the color of player's rank
 * `%helium_player_rank_prefix%` - returns the player's rank prefix
 * `%helium_player_rank_suffix%` - returns the player's rank suffix
-* `%helium_player_coins_formatted%` - returns the amount of coins the player has (formatted with commas)
+* `%helium_player_coins_formated%` - returns the amount of coins the player has (formatted with commas)
 * `%helium_player_coins%` - returns the amount of coins the player has (unformatted)
 * `%helium_player_namemc_vote%` - returns ✔️ if the player has liked the server on NameMC and ✖️ if the player has not
 * `%helium_server_global_online%` - returns the global amount of players online
