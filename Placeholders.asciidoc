@@ -2,7 +2,7 @@
 
 * `%helium_player_chat_color%` - returns player's selected chat color
 * `%helium_rank_name%` - returns player's rank (unformatted)
-* `%helium_rank_display_name` - returns player's rank display name
+* `%helium_rank_display_name%` - returns player's rank display name
 * `%helium_rank_color%` - returns the color of player's rank
 * `%helium_rank_prefix%` - returns the player's rank prefix
 * `%helium_rank_suffix%` - returns the player's rank suffix
@@ -16,4 +16,4 @@
 * `%helium_player_active_tag%` - returns the tag name of the selected player 
 * `%helium_player_active_tag_prefix%` - returns the prefix of the player's selected tag
 * `%helium_player_rank_expires_rounded%` - returns the duration of the player's highest rank grant (rounded/formatted)
-* `%helium_player_rank_expires` - returns the duration of the player's highest rank grant (not rounded/formatted)
+* `%helium_player_rank_expires%` - returns the duration of the player's highest rank grant (not rounded/formatted)
