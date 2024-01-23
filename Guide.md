@@ -10,6 +10,7 @@ We're going to edit a rank with the command /rank edit <rank>
 
 Now you will get a GUI with all the stuff you can edit for that rank. I'm going to change the color.
 ![image](https://github.com/Plasma-Development-Services/Helium-Docs/assets/97298369/b86bac05-4b52-4090-b7f6-19245d9a9a4c)
+
 In here you can choose every color you want, I'll go for dark red. 
 
 Now we're going to change the prefix of the rank. 
