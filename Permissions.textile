@@ -1,5 +1,6 @@
 **Permissions-**
-_Helium Permissions:_
+
+_Moderation Permissions:_
 helium.logs.server
 helium.logs.alts
 helium.logs.request
@@ -9,8 +10,24 @@ helium.logs.filter
 helium.filter.bypass
 helium.staff
 helium.bypass.maintenance
+helium.command.kick
+helium.command.warn
+helium.command.unwarn
+helium.command.mute
+helium.command.tempmute
+helium.command.unmute
+helium.command.ban
+helium.command.unban
+helium.command.blacklist
+helium.command.tempblacklist
+helium.command.blacklist
+helium.command.notes
+helium.command.notes.add
+helium.command.staffchat
+helium.command.adminchat
+helium.command.alts
 
-_Server monitor Permissions_
+_Server Monitor Permissions_
 helium.command.switch
 helium.command.server.list
 helium.command.server.info
@@ -42,6 +59,7 @@ helium.command.tppos
 helium.command.teleportall
 helium.command.top
 helium.command.world
+helium.command.playtime
 
 _Tag Permissions:_
 helium.command.tag.create
@@ -60,3 +78,12 @@ helium.command.rank.create
 helium.command.rank.delete
 helium.command.rank.list
 helium.command.rank.edit
+helium.command.grants
+helium.command.grant
+
+
+_Coin Permissions:_
+helium.command.coins.add
+helium.command.coins.take
+helium.command.coins.set
+helium.command.coins.logs
