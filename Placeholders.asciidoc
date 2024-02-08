@@ -19,8 +19,9 @@
 * `%helium_player_rank_expires_rounded%` - returns the duration of the player's highest rank grant (rounded/formatted)
 * `%helium_player_rank_expires%` - returns the duration of the player's highest rank grant (not rounded/formatted)
 
-Placeholders that can be used within certain files:
-_Tips:_
+**Placeholders that can be used in certain files-**
+
+_Tips.yml:_
 * `<player-ping>` - returns the player's ping
 * `<player-name>` - returns the player's name (unformatted)
 * `<player-display-name>` - returns the player's name (formatted)
