@@ -22,6 +22,7 @@
 **Placeholders that can be used in certain files-**
 
 _Tips.yml:_
+
 * `<player-ping>` - returns the player's ping
 * `<player-name>` - returns the player's name (unformatted)
 * `<player-display-name>` - returns the player's name (formatted)
@@ -54,4 +55,4 @@ _Tips.yml:_
 * `<coin>` - returns a coin symbol
 * `<swords>` - returns a sword symbol
 * `<online-players>` - returns the current online players
-* `<max-players>` - returns the maximum amount of online players
+* `<max-players>` - returns the maximum amount of online players****
