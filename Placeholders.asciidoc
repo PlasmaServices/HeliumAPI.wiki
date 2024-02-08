@@ -18,3 +18,39 @@
 * `%helium_player_active_tag_prefix%` - returns the prefix of the player's selected tag
 * `%helium_player_rank_expires_rounded%` - returns the duration of the player's highest rank grant (rounded/formatted)
 * `%helium_player_rank_expires%` - returns the duration of the player's highest rank grant (not rounded/formatted)
+
+Placeholders that can be used within certain files:
+_Tips:_
+* `<player-ping>` - returns the player's ping
+* `<player-name>` - returns the player's name (unformatted)
+* `<player-display-name>` - returns the player's name (formatted)
+* `<player-custom-name>` - returns the player's custom name
+* `<health>` - returns the player's health
+* `<max-health>` - returns the player's maximum health
+* `<food-level>` - returns the player's food level
+* `<saturation>` - returns the player's saturation
+* `<exp>` - returns the player's exp
+* `<exp-levels>` - returns the player's exp levels
+* `<total-exp>` - returns the player's total exp
+* `<exhaustion>` - returns the player's exhaustion
+* `<player-world>` - returns the world name that the player is in
+* `<player-x>` - returns the player's x coordinate
+* `<player-y>` - returns the player's y coordinate
+* `<player-z>` - returns the player's z coordinate
+* `<player-yaw>` - returns the player's yaw
+* `<player-pitch>` - returns the player's pitch
+* `<vertical-bar>` - returns a vertical bar
+* `<arrows-left>` - returns an arrow pointing left
+* `<arrows-right>` - returns an arrow pointing right
+* `<caution>` - returns a caution symbol
+* `<correct>` - returns a check mark symbol
+* `<incorrect>` - returns an X symbol
+* `<star-cute>` - returns a cute star symbol
+* `<ice-star>` - returns an ice star symbol
+* `<mini-star>` - returns a mini star symbol
+* `<origin-star>` - returns an origin star symbol
+* `<heart>` - returns a heart symbol
+* `<coin>` - returns a coin symbol
+* `<swords>` - returns a sword symbol
+* `<online-players>` - returns the current online players
+* `<max-players>` - returns the maximum amount of online players
