@@ -55,4 +55,4 @@ _Tips.yml:_
 * `<coin>` - returns a coin symbol
 * `<swords>` - returns a sword symbol
 * `<online-players>` - returns the current online players
-* `<max-players>` - returns the maximum amount of online players****
+* `<max-players>` - returns the maximum amount of online players
