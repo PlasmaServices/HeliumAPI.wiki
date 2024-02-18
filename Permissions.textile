@@ -69,6 +69,7 @@ helium.command.tag.edit
 _Profile Permissions:_
 helium.command.chatcolor
 helium.command.tag.<tag-name>
+helium.command.streaming
 
 _Report Permissions:_
 helium.command.reports
