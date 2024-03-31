@@ -1,3 +1,6 @@
+ifdef::env-github[]
+:tip-caption: :bulb:
+
 **Permissions-**
 
 _Moderation Permissions:_
@@ -88,3 +91,5 @@ helium.command.coins.add
 helium.command.coins.take
 helium.command.coins.set
 helium.command.coins.logs
+
+TIP: Having issues? Contact us on our Discord https://dsc.gg/plasmadev[here]
