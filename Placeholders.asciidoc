@@ -56,4 +56,4 @@ ifdef::env-github[]
 * `<online-players>` - returns the current online players
 * `<max-players>` - returns the maximum amount of online players
 
-TIP: Having issues? Contact us on our Discord here[https://dsc.gg/plasmadev]
+TIP: Having issues? Contact us on our Discord https://dsc.gg/plasmadev[here]
