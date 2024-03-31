@@ -1,5 +1,4 @@
-**Placeholders-**
-
+## General Placeholders-
 * `%helium_player_chat_color%` - returns player's selected chat color
 * `%helium_player_rank_name%` - returns player's rank (unformatted)
 * `%helium_player_display_name%`- returns the player's colored display name
@@ -19,10 +18,9 @@
 * `%helium_player_rank_expires_rounded%` - returns the duration of the player's highest rank grant (rounded/formatted)
 * `%helium_player_rank_expires%` - returns the duration of the player's highest rank grant (not rounded/formatted)
 
-**Placeholders that can be used in certain files-**
+## File-specific Placeholders-
 
-_Tips.yml:_
-
+# Tips.yml
 * `<player-ping>` - returns the player's ping
 * `<player-name>` - returns the player's name (unformatted)
 * `<player-display-name>` - returns the player's name (formatted)
