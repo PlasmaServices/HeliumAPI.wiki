@@ -20,6 +20,8 @@ ifdef::env-github[]
 * `%helium_player_active_tag_prefix%` - returns the prefix of the player's selected tag
 * `%helium_player_rank_expires_rounded%` - returns the duration of the player's highest rank grant (rounded/formatted)
 * `%helium_player_rank_expires%` - returns the duration of the player's highest rank grant (not rounded/formatted)
+* `%helium_player_friends%` - returns how many friends the player has
+* `%helium_player_online_friends%` - returns how many online friends the player has
 
 ## Tips.yml
 * `<player-ping>` - returns the player's ping
