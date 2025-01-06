@@ -26,6 +26,8 @@ helium.command.notes.add
 helium.command.staffchat
 helium.command.adminchat
 helium.command.alts
+helium.command.vanish
+helium.command.vanish.see
 
 _Server Monitor Permissions_
 helium.command.switch
