@@ -38,6 +38,8 @@ helium.command.craft
 helium.command.enchant
 helium.command.feed
 helium.command.feed.others
+helium.command.milk
+helium.command.milk.others
 helium.command.flight
 helium.command.flight.others
 helium.command.gamemode
