@@ -23,6 +23,7 @@ helium.command.tempblacklist
 helium.command.blacklist
 helium.command.notes
 helium.command.notes.add
+helium.command.notes.remove
 helium.command.staffchat
 helium.command.adminchat
 helium.command.alts
