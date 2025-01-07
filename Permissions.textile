@@ -29,6 +29,7 @@ helium.command.adminchat
 helium.command.alts
 helium.command.vanish
 helium.command.vanish.see
+helium.punishment.evidence.review
 
 _Server Monitor Permissions_
 helium.command.switch
