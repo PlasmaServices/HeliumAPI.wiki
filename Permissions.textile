@@ -95,3 +95,7 @@ helium.command.coins.add
 helium.command.coins.take
 helium.command.coins.set
 helium.command.coins.logs
+
+_Chatlog Permissions:_
+helium.command.chatlogs
+helium.command.chatlogs.clear
