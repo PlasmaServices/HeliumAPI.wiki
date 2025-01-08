@@ -21,9 +21,6 @@ helium.command.unban
 helium.command.blacklist
 helium.command.tempblacklist
 helium.command.blacklist
-helium.command.notes
-helium.command.notes.add
-helium.command.notes.remove
 helium.command.staffchat
 helium.command.adminchat
 helium.command.alts
@@ -89,12 +86,16 @@ helium.command.rank.edit
 helium.command.grants
 helium.command.grant
 
-
 _Coin Permissions:_
 helium.command.coins.add
 helium.command.coins.take
 helium.command.coins.set
 helium.command.coins.logs
+
+_Note Permissions:_
+helium.command.notes
+helium.command.notes.add
+helium.command.notes.remove
 
 _Chatlog Permissions:_
 helium.command.chatlogs
