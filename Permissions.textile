@@ -100,3 +100,7 @@ helium.command.notes.remove
 _Chatlog Permissions:_
 helium.command.chatlogs
 helium.command.chatlogs.clear
+
+_Commandlog Permissions:_
+helium.command.commandlogs
+helium.command.commandlogs.clear
