@@ -104,3 +104,6 @@ helium.command.chatlogs.clear
 _Commandlog Permissions:_
 helium.command.commandlogs
 helium.command.commandlogs.clear
+
+_WebEditor Permissions:_
+helium.command.webeditor
