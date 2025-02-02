@@ -23,6 +23,7 @@ helium.command.tempblacklist
 helium.command.blacklist
 helium.command.staffchat
 helium.command.adminchat
+helium.command.managementchat
 helium.command.alts
 helium.command.vanish
 helium.command.vanish.see
