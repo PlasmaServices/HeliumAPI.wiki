@@ -109,3 +109,9 @@ helium.command.commandlogs.clear
 
 _WebEditor Permissions:_
 helium.command.webeditor
+
+_Warp Permissions:_
+helium.command.setwarp
+helium.command.warp
+helium.command.warps
+helium.command.delwarp
