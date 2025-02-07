@@ -67,6 +67,10 @@ helium.command.teleportall
 helium.command.top
 helium.command.world
 helium.command.playtime
+helium.command.bans
+helium.command.mutes
+helium.command.warns
+helium.command.blacklists
 
 _Tag Permissions:_
 helium.command.tag.create
@@ -117,3 +121,7 @@ helium.command.setwarp
 helium.command.warp
 helium.command.warps
 helium.command.delwarp
+
+_VPN Permissions:_
+helium.command.vpn.whitelist
+helium.command.vpn.unwhitelist
