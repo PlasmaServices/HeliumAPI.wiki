@@ -36,6 +36,7 @@ _Server Monitor Permissions_
 helium.command.switch
 helium.command.server.list
 helium.command.server.info
+helium.command.reboot
 
 _Essentials Permissions:_
 helium.command.broadcast
